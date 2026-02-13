@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AutomationSuite">
+
+    <test name="AllTests">
+        <classes>
+            <class name="tests.RegisterUserTest"/>
+          <class name="tests.LoginUserTest"/>
+            <class name="tests.LoginInvalidUserTest"/>
+            <class name="tests.LogoutUserTest"/>
+            <class name="tests.RegisterExistingUserTest"/>
+            <class name="tests.ContactUsTest"/>
+            <class name="tests.TestCasesTest"/>
+              <class name="tests.ProductsTest"/>
+              <class name="tests.SearchProductTest"/>
+               <class name="tests.SubscriptionHomeTest"/>
+        </classes>
+    </test>
+
+</suite>
+
